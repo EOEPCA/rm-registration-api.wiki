@@ -24,7 +24,8 @@ The EOEPCA building blocks support several types of data and services to be disc
  * other Services
 
 The Workspace API has defined several registration endpoints for users to be able to register all the above categories in their own workspace.
-More specifically the Workspace API offers the following endpoints:
+The Registration API is a slim version (fork) of the Workspace API providing only the registration functionality.
+More specifically the Registration API offers the following endpoints:
 
 ## /register/
 
